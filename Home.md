@@ -1,8 +1,10 @@
 Chess Music
 # Description
-Product owner: John Richardson, john.sullivan.richardson@gmail.com
-Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
-Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
+* Product owner: John Richardson, john.sullivan.richardson@gmail.com
+* Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
+* Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
+***
+
 
 
 # Github link
