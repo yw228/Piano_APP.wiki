@@ -1,10 +1,9 @@
 # Chess Music
 # Product owner
 * John Richardson john.sullivan.richardson@gmail.com
-# Description
+# Introduction
 * Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
 * Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
-
 # Prioritized List of Features
 1. User should be able to play a game of chess on their phone with a friend.
 2. User should be able to have options for converting the game of chess into music; such as playing
@@ -20,7 +19,7 @@ convert the last game they played into music for free, but they would need to pa
 subscription to be able to save multiple games and multiple songs and share them with their
 friends).
 6. User can download the app from Apple and Google app stores.
-# List of Resources
+# List of Resources suggestion 
 * We will set up a shared GitHub.
 * I am thinking we could use React Native for programming, but I am open to alternatives based
 on what the team is most familiar with and what would be most feasible for creating an app that
