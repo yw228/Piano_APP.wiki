@@ -48,10 +48,10 @@ for generating sound.
 
 
 # Collaborators
-- Jay Lee
-- Yiqi Wang
-- Zachary Wallace
-- Kelly Turner
+- Jay Lee - Sprint master
+- Yiqi Wang - Technical lead
+- Zachary Wallace - Demonstration master
+- Kelly Turner - Backlog management
 
 # Weekly Status Reports
 
