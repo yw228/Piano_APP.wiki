@@ -1,6 +1,8 @@
 # Chess Music
+
 # Product owner
 * John Richardson john.sullivan.richardson@gmail.com
+
 # Introduction
 * Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
 * Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
@@ -40,12 +42,17 @@ for generating sound.
 # Resource link
 * https://github.com/jsrich/chessmusic
 * https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
+
 # Technology
+### Scrum
+* Tello
+
 ### Front-end:
+* React-Native 
 
 
 ### Back-end:
-
+* 
 
 # Collaborators
 - Jay Lee - Sprint master
@@ -53,7 +60,7 @@ for generating sound.
 - Zachary Wallace - Demonstration master
 - Kelly Turner - Backlog management
 
-# Weekly Status Reports
+# Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
 
 
 # Deliverables
