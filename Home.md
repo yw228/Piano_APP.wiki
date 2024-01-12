@@ -40,6 +40,7 @@ for generating sound.
 # Github link
 
 
+# Technology
 ### Front-end:
 
 
