@@ -1,12 +1,13 @@
 # Chess Music
 
 # Product owner
-* John Richardson john.sullivan.richardson@gmail.com
+### Contact Details
+* John Richardson: john.sullivan.richardson@gmail.com
 
 # Introduction
 ### Videos
-* Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
-* Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
+* Introduction video: https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
+* Demonstration video: https://www.youtube.com/watch?v=2U7vRRryuX0
 
 # Prioritized List of Features
 1. User should be able to play a game of chess on their phone with a friend.
@@ -34,8 +35,8 @@ for generating sound.
 
 
 # Resource link
-* https://github.com/jsrich/chessmusic
-* https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
+* Github: https://github.com/jsrich/chessmusic
+* Google Drive: https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
 
 # Technology
 ### Scrum
@@ -60,11 +61,11 @@ for generating sound.
 # Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
 
 
-# Deliverables
+# Deliverables for classes
 * Project Initial Report: https://docs.google.com/document/d/15lUt1xRbGw6GvfQ3_oUp7wkaK5HNij4IC1I3JPR2EoA/edit
 
 
-# Others
+# Record Keeping
 * First meeting agenda: https://docs.google.com/document/d/1VZvzwBMBLIrmh3U7tRtEm5Np2xkLvlkFY0Gr_t7-s_4/edit
 
 
