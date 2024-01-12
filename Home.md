@@ -4,8 +4,10 @@
 * John Richardson john.sullivan.richardson@gmail.com
 
 # Introduction
+### Videos
 * Introduction video https://www.youtube.com/watch?v=RF0zJ6M0CM0&themeRefresh=1
 * Demonstration video https://www.youtube.com/watch?v=2U7vRRryuX0
+
 # Prioritized List of Features
 1. User should be able to play a game of chess on their phone with a friend.
 2. User should be able to have options for converting the game of chess into music; such as playing
@@ -52,7 +54,7 @@ for generating sound.
 
 
 ### Back-end:
-* 
+* Pending
 
 # Collaborators
 - Jay Lee - Sprint master
