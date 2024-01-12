@@ -47,7 +47,7 @@ for generating sound.
 
 # Technology
 ### Scrum
-* Tello
+* Trello
 
 ### Front-end:
 * React-Native 
