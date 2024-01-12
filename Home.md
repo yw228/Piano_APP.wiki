@@ -60,11 +60,12 @@ for generating sound.
 # Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
 
 
-# Deliverables(Demos)
+# Deliverables
+* Project Initial Report: https://docs.google.com/document/d/15lUt1xRbGw6GvfQ3_oUp7wkaK5HNij4IC1I3JPR2EoA/edit
 
 
 # Others
-
+* First meeting agenda: https://docs.google.com/document/d/1VZvzwBMBLIrmh3U7tRtEm5Np2xkLvlkFY0Gr_t7-s_4/edit
 
 
 
