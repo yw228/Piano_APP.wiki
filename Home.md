@@ -38,7 +38,7 @@ for generating sound.
 
 
 # Github link
-
+https://github.com/jsrich/chessmusic
 
 # Technology
 ### Front-end:
