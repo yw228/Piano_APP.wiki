@@ -38,8 +38,8 @@ for generating sound.
 
 
 # Resource link
-https://github.com/jsrich/chessmusic
-https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
+* https://github.com/jsrich/chessmusic
+* https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
 # Technology
 ### Front-end:
 
