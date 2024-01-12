@@ -38,9 +38,10 @@ for generating sound.
 * Github: https://github.com/jsrich/chessmusic
 * Google Drive: https://drive.google.com/drive/folders/1Wvi7sQlPBzna-gFLNXoofFi_C_9IhsVo
 
+
 # Technology
 ### Scrum
-* Trello
+* Trello : https://trello.com/b/cViXdPcj/chess-music
 
 ### Front-end:
 * React-Native 
@@ -51,6 +52,10 @@ for generating sound.
 
 ### Cloud Provider:
 * Amazaon AWS
+
+### Communcation:
+* Google team meeting : Pending
+* Discord : https://discord.gg/KjZu7KEU
 
 # Collaborators
 - Jay Lee - Sprint master
