@@ -23,22 +23,14 @@ convert the last game they played into music for free, but they would need to pa
 subscription to be able to save multiple games and multiple songs and share them with their
 friends).
 6. User can download the app from Apple and Google app stores.
-# List of Resources suggestion 
+
+# List of Resources
 * We will set up a shared GitHub.
-* I am thinking we could use React Native for programming, but I am open to alternatives based
-on what the team is most familiar with and what would be most feasible for creating an app that
-is compatible with both iOS and Android.
+* We will use React Native for programming, so the app will be compatible with both iOS and Android.
 * A cloud service will be made available when we get to building of the cloud-based features (e.g.,
-playing with a friend online and saving games). I am open to whichever cloud-based platform
-the team is most familiar with and capable of using: AWS, Google, or Azure. This won’t be
-necessary at the beginning as we just develop the features of playing with a friend who is
-present and converting it to music.
-* I have audio files of piano notes to use with the app, but I would also like to explore alternatives
+playing with a friend online and saving games. We are going to use Amazon AWS.
+* We have audio files of piano notes to use with the app, but we would also like to explore alternatives
 for generating sound.
-
-
-
-
 
 
 # Resource link
@@ -56,6 +48,9 @@ for generating sound.
 ### Back-end:
 * Pending
 
+### Cloud Provider:
+* Amazaon AWS
+
 # Collaborators
 - Jay Lee - Sprint master
 - Yiqi Wang - Technical lead
@@ -65,7 +60,7 @@ for generating sound.
 # Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
 
 
-# Deliverables
+# Deliverables(Demos)
 
 
 # Others
