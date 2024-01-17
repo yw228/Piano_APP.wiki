@@ -69,6 +69,7 @@ for generating sound.
 # Deliverables for classes
 * Project Initial Report: https://docs.google.com/document/d/15lUt1xRbGw6GvfQ3_oUp7wkaK5HNij4IC1I3JPR2EoA/edit
 * Sprint planning #1 (1/17–1/26): https://docs.google.com/document/d/1wFnkQsEiotliAYRlzFGVieDyXMPQSPh-uauvGAHHchk/edit
+* Status Report : https://docs.google.com/spreadsheets/d/1bMglbSCJ5iVKjWLxWnEjtTAWahXOjq3R/edit?usp=sharing&ouid=117840539118354199183&rtpof=true&sd=true
 
 # Record-keeping
 * First meeting agenda: https://docs.google.com/document/d/1VZvzwBMBLIrmh3U7tRtEm5Np2xkLvlkFY0Gr_t7-s_4/edit
