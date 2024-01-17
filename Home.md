@@ -58,10 +58,10 @@ for generating sound.
 * Discord : https://discord.gg/KjZu7KEU
 
 # Collaborators
-- Jay Lee - Sprint master
-- Yiqi Wang - Technical lead
-- Zachary Wallace - Demonstration master
-- Kelly Turner - Backlog management
+- Jay Lee - Sprint master -> Features for playing music
+- Yiqi Wang - Technical lead -> Back end structure/data
+- Zachary Wallace - Demonstration master -> Chess game
+- Kelly Turner - Backlog management -> Front end display + design
 
 # Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
 
