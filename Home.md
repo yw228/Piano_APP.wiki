@@ -63,8 +63,8 @@ for generating sound.
 - Zachary Wallace - Demonstration master -> Chess game
 - Kelly Turner - Backlog management -> Front end display + design
 
-# Weekly Status Reports (Weekly Friday 11:00 Mountain Time)
-
+# Weekly Status/Hours Reports (Weekly Meeting Friday 11:00 Mountain Time)
+* 10:30 AM Mountain Time  1/19
 
 # Deliverables for classes
 * Project Initial Report: https://docs.google.com/document/d/15lUt1xRbGw6GvfQ3_oUp7wkaK5HNij4IC1I3JPR2EoA/edit
