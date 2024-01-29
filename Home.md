@@ -43,11 +43,10 @@ for generating sound.
 ### Scrum
 * Trello : https://trello.com/b/cViXdPcj/chess-music
 
-### Front-end:
-* React-Native 
+### Front-end(Client):
+* ~~React-Native~~ Flutter
 
-
-### Back-end:
+### Back-end(Server):
 * Pending
 
 ### Cloud Provider:
