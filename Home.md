@@ -53,7 +53,7 @@ for generating sound.
 * Amazaon AWS
 
 ### Communcation:
-* Google team meeting : Pending
+* Google team meeting : meet.google.com/him-atzi-idc (Every Friday 10:30 Mountain Time)
 * Discord : https://discord.gg/KjZu7KEU
 
 # Collaborators
@@ -63,7 +63,7 @@ for generating sound.
 - Kelly Turner - Backlog management -> Front end display + design
 
 # Weekly Status/Hours Reports (Weekly Meeting Friday 11:00 Mountain Time)
-* 10:30 AM Mountain Time  1/19
+* Sprint 1 hour report: 
 
 # Deliverables for classes
 * Project Initial Report: https://docs.google.com/document/d/15lUt1xRbGw6GvfQ3_oUp7wkaK5HNij4IC1I3JPR2EoA/edit
